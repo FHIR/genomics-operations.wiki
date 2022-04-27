@@ -1,4 +1,4 @@
-# HL7 FHIR Genomics Operations - Reference Implementation
+##  HL7 FHIR Genomics Operations - Reference Implementation
 
 This site is a reference implementation of [HL7 FHIR Genomics Operations](http://build.fhir.org/ig/HL7/genomics-reporting/branches/operations/operations.html).
 
